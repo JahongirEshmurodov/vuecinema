@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+.container{
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+body {
+    background: #040D1F;
+}
+.btn {
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 12px;
+   background: #F18128;
+   color: #000;
+   border-radius: 4px;
+   transition: 0.3s;
+   display: inline-block;
+   position: relative;
+   width: 166px;
+   border: none;
+   outline: none;
+}
+.btn:hover{
+    background: #040D1F;
+    color: #fff;
+}
